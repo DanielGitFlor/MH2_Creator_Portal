@@ -1,0 +1,12 @@
+{
+    "id": "teeth_forward",
+    "name": "Teeth_forward",
+    "type": "target",
+    "license": "CC0",
+    "description": "Simple target that put the teeth a bit more forward.",
+    "author": "Daniel Flores",
+    "files": [
+        "assets/target/teeth_forward/Teeth_forward_daniflor.target",
+        "assets/target/teeth_forward/Teeth_forward_daniflor.thumb"
+    ]
+}
